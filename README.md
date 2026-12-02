@@ -66,10 +66,18 @@ After all questions are answered:
 - You can select to view the Initial Model or Final Model in the editor.
 - Files are provided with the differences highlighted between Initial Model and Final Model.
 - The bot will provide a session id to complete the [survey](https://forms.cloud.microsoft/e/GnWQVdNHSD).
+---
+
+## Research information
+
+For more information about the tool you can check the [blog post](https://modeling-languages.com/human-llm-modeling-collaboration/), and [Human-LLM collaborative domain modeling paper](https://link.springer.com/article/10.1007/s10270-026-01414-5).
+
+The following forms are part of the study: 
+1. [Participant Information](resources/participant-consent-form.pdf)
+2. [Informed Consent](resources/participant-information-sheet.pdf)
 
 ---
 
 ## Survey of the tool
 
 We kindly ask you to complete a short survey about your experience using the tool: [Click on this link to access the survey](https://forms.cloud.microsoft/e/GnWQVdNHSD).
-# Human-LLM-Collaborative-DM
