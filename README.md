@@ -81,3 +81,6 @@ The following forms are part of the study:
 ## Survey of the tool
 
 We kindly ask you to complete a short survey about your experience using the tool: [Click on this link to access the survey](https://forms.cloud.microsoft/e/GnWQVdNHSD).
+
+## QR code
+![QR code](resources/qrcode.png)
